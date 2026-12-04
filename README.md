@@ -286,17 +286,4 @@ Chunking large prompts improves response quality and helps organize complex info
 | Copilot | 4        | 4       | 3               | 4          | 4         | 19    |
 
 
-# Conclusion
-
-The experiment shows that prompt structure and refinement significantly improve AI-generated responses. Comparative prompts provide analytical outputs, experiential prompts generate human-like perspectives, and refined prompts increase technical accuracy and relevance.
-
-Among the evaluated tools:
-
-* [ChatGPT](https://chatgpt.com?utm_source=chatgpt.com) produced the most detailed and structured responses.
-* [Google Gemini](https://gemini.google.com?utm_source=chatgpt.com) provided strong technical explanations.
-* [Microsoft Copilot](https://copilot.microsoft.com?utm_source=chatgpt.com) delivered concise and practical outputs.
-
-Proper prompt engineering helps improve AI performance, accuracy, and efficiency in industrial automation applications.
-
-
 # Result: The various types of Prompts are executed successfully with generated the report.
